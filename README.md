@@ -8,14 +8,17 @@ My competitive programming solutions from LeetCode
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/AnirbanSahaArgho/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0015-3sum](https://github.com/AnirbanSahaArgho/LeetCode/tree/master/0015-3sum) |
+| [0969-pancake-sorting](https://github.com/AnirbanSahaArgho/LeetCode/tree/master/0969-pancake-sorting) |
 ## Two Pointers
 |  |
 | ------- |
 | [0015-3sum](https://github.com/AnirbanSahaArgho/LeetCode/tree/master/0015-3sum) |
+| [0969-pancake-sorting](https://github.com/AnirbanSahaArgho/LeetCode/tree/master/0969-pancake-sorting) |
 ## Sorting
 |  |
 | ------- |
 | [0015-3sum](https://github.com/AnirbanSahaArgho/LeetCode/tree/master/0015-3sum) |
+| [0969-pancake-sorting](https://github.com/AnirbanSahaArgho/LeetCode/tree/master/0969-pancake-sorting) |
 ## Hash Table
 |  |
 | ------- |
@@ -45,4 +48,8 @@ My competitive programming solutions from LeetCode
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/AnirbanSahaArgho/LeetCode/tree/master/0020-valid-parentheses) |
+## Greedy
+|  |
+| ------- |
+| [0969-pancake-sorting](https://github.com/AnirbanSahaArgho/LeetCode/tree/master/0969-pancake-sorting) |
 <!---LeetCode Topics End-->
